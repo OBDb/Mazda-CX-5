@@ -4,5 +4,5 @@ test_cases:
     CX5_ENG_LOAD_ACT: 10.98039
   response: 7E80562F443001C
 - expected_values:
-    CX5_ENG_LOAD_ACT: 63.52941
-  response: 7E80562F44300A2
+    CX5_ENG_LOAD_ACT: 77.2549
+  response: 7E80562F44300C5
