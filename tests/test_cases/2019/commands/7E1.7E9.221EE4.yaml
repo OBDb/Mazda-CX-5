@@ -1,0 +1,20 @@
+command_id: 7E1.7E9.221EE4
+test_cases:
+- expected_values:
+    CX5_TQ_ACT: 12
+  response: 7E905621EE40258
+- expected_values:
+    CX5_TQ_ACT: 15
+  response: 7E905621EE402EE
+- expected_values:
+    CX5_TQ_ACT: 57
+  response: 7E905621EE40B22
+- expected_values:
+    CX5_TQ_ACT: 100
+  response: 7E905621EE41388
+- expected_values:
+    CX5_TQ_ACT: -29
+  response: 7E905621EE4FA56
+- expected_values:
+    CX5_TQ_ACT: -28
+  response: 7E905621EE4FA88

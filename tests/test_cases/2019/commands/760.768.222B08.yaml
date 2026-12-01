@@ -1,0 +1,26 @@
+command_id: 760.768.222B08
+test_cases:
+- expected_values:
+    CX5_RR_VSS: 0
+  response: 76804622B0800
+- expected_values:
+    CX5_RR_VSS: 6
+  response: 76804622B0806
+- expected_values:
+    CX5_RR_VSS: 8
+  response: 76804622B0808
+- expected_values:
+    CX5_RR_VSS: 9
+  response: 76804622B0809
+- expected_values:
+    CX5_RR_VSS: 38
+  response: 76804622B0826
+- expected_values:
+    CX5_RR_VSS: 40
+  response: 76804622B0828
+- expected_values:
+    CX5_RR_VSS: 44
+  response: 76804622B082C
+- expected_values:
+    CX5_RR_VSS: 55
+  response: 76804622B0837

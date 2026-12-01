@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2203DC
+test_cases:
+- expected_values:
+    CX5_HPFP_DES: 1450.3774
+  response: 7E8056203DC03E8
+- expected_values:
+    CX5_HPFP_DES: 1885.49062
+  response: 7E8056203DC0514
+- expected_values:
+    CX5_HPFP_DES: 2300.29855
+  response: 7E8056203DC0632
+- expected_values:
+    CX5_HPFP_DES: 2480.14535
+  response: 7E8056203DC06AE

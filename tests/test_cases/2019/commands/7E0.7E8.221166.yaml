@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221166
+test_cases:
+- expected_values:
+    CX5_EVAP_PURGE_CMD: 0
+  response: '7E8056211660000'
+- expected_values:
+    CX5_EVAP_PURGE_CMD: 14.31274
+  response: '7E8056211661252'
+- expected_values:
+    CX5_EVAP_PURGE_CMD: 16.24756
+  response: 7E80562116614CC
+- expected_values:
+    CX5_EVAP_PURGE_CMD: 25.33264
+  response: 7E805621166206D
+- expected_values:
+    CX5_EVAP_PURGE_CMD: 57.69043
+  response: 7E80562116649D8

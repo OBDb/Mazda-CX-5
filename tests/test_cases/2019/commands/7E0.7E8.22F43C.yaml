@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22F43C
+test_cases:
+- expected_values:
+    CX5_CAT_TEMP: 427.5
+  response: 7E80562F43C1243
+- expected_values:
+    CX5_CAT_TEMP: 463.1
+  response: 7E80562F43C13A7
+- expected_values:
+    CX5_CAT_TEMP: 476.7
+  response: 7E80562F43C142F
+- expected_values:
+    CX5_CAT_TEMP: 564.2
+  response: 7E80562F43C179A
+- expected_values:
+    CX5_CAT_TEMP: 566.9
+  response: 7E80562F43C17B5
+- expected_values:
+    CX5_CAT_TEMP: 612.7
+  response: 7E80562F43C197F
