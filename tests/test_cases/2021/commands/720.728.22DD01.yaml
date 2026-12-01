@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     CX5_ODO_720: 81403
   response: 7280662DD01013DFB
+- expected_values:
+    CX5_ODO_720: 81898
+  response: 7280662DD01013FEA

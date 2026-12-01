@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     CX5_AAT_V: 1.99413
   response: 7E8056203BA0198
+- expected_values:
+    CX5_AAT_V: 2.11144
+  response: 7E8056203BA01B0
+- expected_values:
+    CX5_AAT_V: 2.11632
+  response: 7E8056203BA01B1
