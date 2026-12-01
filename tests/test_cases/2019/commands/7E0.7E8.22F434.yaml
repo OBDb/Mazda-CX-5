@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22F434
+test_cases:
+- expected_values:
+    CX5_AIR_FUEL_RAT: 13.5783
+  response: 7E80762F43476B77F7D
+- expected_values:
+    CX5_AIR_FUEL_RAT: 14.21989
+  response: 7E80762F4347C537FE2
+- expected_values:
+    CX5_AIR_FUEL_RAT: 14.60949
+  response: 7E80762F4347FBB8000
+- expected_values:
+    CX5_AIR_FUEL_RAT: 14.65819
+  response: 7E80762F43480288003
+- expected_values:
+    CX5_AIR_FUEL_RAT: 14.74933
+  response: 7E80762F43480F4800E
+- expected_values:
+    CX5_AIR_FUEL_RAT: 24.05859
+  response: 7E80762F434D2588180
+- expected_values:
+    CX5_AIR_FUEL_RAT: 29.2801
+  response: 7E80762F434FFFF83D9

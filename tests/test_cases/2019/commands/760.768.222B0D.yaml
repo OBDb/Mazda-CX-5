@@ -1,0 +1,20 @@
+command_id: 760.768.222B0D
+test_cases:
+- expected_values:
+    CX5_BRK_FL_P: 0
+  response: 76805622B0D0000
+- expected_values:
+    CX5_BRK_FL_P: 9
+  response: 76805622B0D0009
+- expected_values:
+    CX5_BRK_FL_P: 13
+  response: 76805622B0D000D
+- expected_values:
+    CX5_BRK_FL_P: 27
+  response: 76805622B0D001B
+- expected_values:
+    CX5_BRK_FL_P: 49
+  response: 76805622B0D0031
+- expected_values:
+    CX5_BRK_FL_P: 78
+  response: 76805622B0D004E

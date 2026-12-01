@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22F40B
+test_cases:
+- expected_values:
+    CX5_MAP_7E0: 2.6107
+  response: 7E80462F40B12
+- expected_values:
+    CX5_MAP_7E0: 2.90078
+  response: 7E80462F40B14
+- expected_values:
+    CX5_MAP_7E0: 3.19086
+  response: 7E80462F40B16
+- expected_values:
+    CX5_MAP_7E0: 3.77101
+  response: 7E80462F40B1A
+- expected_values:
+    CX5_MAP_7E0: 5.80156
+  response: 7E80462F40B28
+- expected_values:
+    CX5_MAP_7E0: 9.57257
+  response: 7E80462F40B42
+- expected_values:
+    CX5_MAP_7E0: 10.87792
+  response: 7E80462F40B4B

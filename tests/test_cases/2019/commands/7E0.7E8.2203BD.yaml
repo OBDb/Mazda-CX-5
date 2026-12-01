@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2203BD
+test_cases:
+- expected_values:
+    CX5_CL_LC: 0.27539
+  response: 7E8056203BD08D0
+- expected_values:
+    CX5_CL_LC: 0.44531
+  response: 7E8056203BD0E40
+- expected_values:
+    CX5_CL_LC: 0.52637
+  response: 7E8056203BD10D8
+- expected_values:
+    CX5_CL_LC: 0.6604
+  response: 7E8056203BD1522
+- expected_values:
+    CX5_CL_LC: 3.9
+  response: 7E8056203BD7FFF

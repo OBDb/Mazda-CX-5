@@ -1,0 +1,20 @@
+command_id: 7E1.7E9.221EC7
+test_cases:
+- expected_values:
+    CX5_TQ_DES: 12
+  response: 7E905621EC70258
+- expected_values:
+    CX5_TQ_DES: 16
+  response: 7E905621EC70320
+- expected_values:
+    CX5_TQ_DES: 56
+  response: 7E905621EC70AF0
+- expected_values:
+    CX5_TQ_DES: 100
+  response: 7E905621EC71388
+- expected_values:
+    CX5_TQ_DES: -29
+  response: 7E905621EC7FA56
+- expected_values:
+    CX5_TQ_DES: -28
+  response: 7E905621EC7FA88

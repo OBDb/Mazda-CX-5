@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220304
+test_cases:
+- expected_values:
+    CX5_CMD_GEN_V: 14.05782
+  response: '7E8056203047087'
+- expected_values:
+    CX5_CMD_GEN_V: 14.0583
+  response: '7E8056203047088'
+- expected_values:
+    CX5_CMD_GEN_V: 14.05879
+  response: '7E8056203047089'

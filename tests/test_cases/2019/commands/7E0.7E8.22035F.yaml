@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22035F
+test_cases:
+- expected_values:
+    CX5_RO2_V: 0.00879
+  response: 7E80562035F0009
+- expected_values:
+    CX5_RO2_V: 0.00977
+  response: 7E80562035F000A
+- expected_values:
+    CX5_RO2_V: 0.72949
+  response: 7E80562035F02EB
+- expected_values:
+    CX5_RO2_V: 0.74316
+  response: 7E80562035F02F9
+- expected_values:
+    CX5_RO2_V: 0.88477
+  response: 7E80562035F038A
+- expected_values:
+    CX5_RO2_V: 0.92969
+  response: 7E80562035F03B8

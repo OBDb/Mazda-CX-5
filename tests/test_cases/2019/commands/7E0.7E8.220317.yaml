@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.220317
+test_cases:
+- expected_values:
+    CX5_VCT_EXH_DUTY: 0
+  response: '7E8056203170000'
+- expected_values:
+    CX5_VCT_EXH_DUTY: 24.4812
+  response: 7E8056203171F56
+- expected_values:
+    CX5_VCT_EXH_DUTY: 33.20618
+  response: 7E8056203172A81
+- expected_values:
+    CX5_VCT_EXH_DUTY: 40.55481
+  response: 7E80562031733E9
+- expected_values:
+    CX5_VCT_EXH_DUTY: 42.14172
+  response: 7E80562031735F1
