@@ -11,4 +11,7 @@ test_cases:
   response: 7E80762F4347F858007
 - expected_values:
     CX5_AIR_FUEL_RAT: 29.2801
+  response: 7E80762F434FFFF7FFB
+- expected_values:
+    CX5_AIR_FUEL_RAT: 29.2801
   response: 7E80762F434FFFF847C
