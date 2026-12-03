@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22F42F
 test_cases:
 - expected_values:
+    CX5_FLI: 54.5098
+  response: 7E80462F42F8B
+- expected_values:
     CX5_FLI: 58.03922
   response: 7E80462F42F94
 - expected_values:

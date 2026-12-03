@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2203BA
 test_cases:
 - expected_values:
-    CX5_AAT_V: 2.17009
-  response: 7E8056203BA01BC
+    CX5_AAT_V: 1.95992
+  response: 7E8056203BA0191
 - expected_values:
     CX5_AAT_V: 2.2434
   response: 7E8056203BA01CB
