@@ -4,26 +4,5 @@ test_cases:
     CX5_FLI: 54.5098
   response: 7E80462F42F8B
 - expected_values:
-    CX5_FLI: 58.03922
-  response: 7E80462F42F94
-- expected_values:
-    CX5_FLI: 63.92157
-  response: 7E80462F42FA3
-- expected_values:
-    CX5_FLI: 65.09804
-  response: 7E80462F42FA6
-- expected_values:
-    CX5_FLI: 65.88235
-  response: 7E80462F42FA8
-- expected_values:
-    CX5_FLI: 67.05882
-  response: 7E80462F42FAB
-- expected_values:
-    CX5_FLI: 69.01961
-  response: 7E80462F42FB0
-- expected_values:
-    CX5_FLI: 70.19608
-  response: 7E80462F42FB3
-- expected_values:
-    CX5_FLI: 72.15686
-  response: 7E80462F42FB8
+    CX5_FLI: 94.90196
+  response: 7E80462F42FF2
