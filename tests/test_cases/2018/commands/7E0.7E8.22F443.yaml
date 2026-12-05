@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F443
 test_cases:
 - expected_values:
-    CX5_ENG_LOAD_ACT: 9.80392
-  response: 7E80562F4430019
+    CX5_ENG_LOAD_ACT: 7.45098
+  response: 7E80562F4430013
 - expected_values:
     CX5_ENG_LOAD_ACT: 83.52941
   response: 7E80562F44300D5
