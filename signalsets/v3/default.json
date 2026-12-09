@@ -1206,7 +1206,7 @@
   "signals": [
     {"id": "CX5_TQ_ACT", "path": "Engine", "fmt": { "len": 16, "max": 655, "min": -655, "div": 50, "sign": true, "unit": "newtonMeters" }, "name": "Torque, actual"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "DD01"}, "freq": 30, "filter": { "to": 2016, "from": 2022 }, "dbgfilter": { "to": 2025, "from": 2027 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "DD01"}, "freq": 30, "filter": { "to": 2016, "from": 2022 }, "dbgfilter": { "to": 2024, "from": 2027 },
   "signals": [
     {"id": "CX5_TRANS_ODO", "path": "Transmission", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Transmission odometer", "suggestedMetric": "odometer"}
   ]}
