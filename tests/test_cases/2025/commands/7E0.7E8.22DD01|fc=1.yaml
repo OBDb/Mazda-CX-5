@@ -4,29 +4,76 @@ test_cases:
     CX5_ODO: 9782
   response: 7E80662DD01002636
 - expected_values:
-    CX5_ODO: 9783
-  response: 7E80662DD01002637
-- expected_values:
-    CX5_ODO: 9785
-  response: 7E80662DD01002639
-- expected_values:
     CX5_ODO: 12816
   response: 7E80662DD01003210
 - expected_values:
-    CX5_ODO: 12817
-  response: 7E80662DD01003211
-- expected_values:
-    CX5_ODO: 12819
-  response: 7E80662DD01003213
-- expected_values:
-    CX5_ODO: 12821
-  response: 7E80662DD01003215
-- expected_values:
-    CX5_ODO: 24126
-  response: 7E80662DD01005E3E
-- expected_values:
-    CX5_ODO: 24127
-  response: 7E80662DD01005E3F
-- expected_values:
     CX5_ODO: 24872
   response: 7E80662DD01006128
+- expected_values:
+    CX5_ODO: 31926
+  response: 7E80662DD01007CB6
+- expected_values:
+    CX5_ODO: 31932
+  response: 7E80662DD01007CBC
+- expected_values:
+    CX5_ODO: 31925
+  response: |-
+    > 7E0.7E8.2216CF
+    NO DATA
+    > 7E0.7E8.221174
+    NO DATA
+    > 7E0.7E8.220967
+    NO DATA
+    > 7E0.7E8.2203AF
+    NO DATA
+    > 7E0.7E8.2216E1
+    NO DATA
+    > 7E1.7E9.2211B3
+    NO DATA
+    > 7E1.7E9.221674
+    NO DATA
+    > 7E0.7E8.2205FC
+    NO DATA
+    > 7E0.7E8.2203F5
+    NO DATA
+    > 726.72E.22D926
+    CAN ERROR
+    NO DATA
+    > 7E0.7E8.22051D
+    NO DATA
+    > 7E0.7E8.22041F
+    NO DATA
+    > 7E0.7E8.22163A
+    NO DATA
+    > 7E0.7E8.220900
+    NO DATA
+    > 7E0.7E8.2203DB
+    NO DATA
+    > 7E0.7E8.22113C
+    NO DATA
+    > 7E0.7E8.22160E
+    NO DATA
+    > 726.72E.22D922
+    NO DATA
+    > 7E0.7E8.220338
+    NO DATA
+    > 7E0.7E8.22053F
+    NO DATA
+    > 7E0.7E8.2216CE
+    NO DATA
+    > 7E0.7E8.221410
+    NO DATA
+    > 7E0.7E8.221103
+    NO DATA
+    > 7E0.7E8.220370
+    NO DATA
+    > 7E0.7E8.220353
+    NO DATA
+    > 7E0.7E8.22033E
+    NO DATA
+    > 7E0.7E8.2209DB
+    NO DATA
+    > 7E0.7E8.220334
+    NO DATA
+    > 726.72E.22DD01|f=2022-;-2016
+    7E80662DD01007CB5
