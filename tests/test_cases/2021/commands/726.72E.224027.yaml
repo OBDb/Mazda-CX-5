@@ -7,6 +7,9 @@ test_cases:
     CX5_12V_AGE: 48
   response: '72E056240270002'
 - expected_values:
+    CX5_12V_AGE: 264
+  response: 72E05624027000B
+- expected_values:
     CX5_12V_AGE: 49176
   response: '72E056240270801'
 - expected_values:

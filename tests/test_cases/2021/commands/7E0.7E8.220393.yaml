@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     CX5_AC_P: 306.89987
   response: '7E8056203930422'
+- expected_values:
+    CX5_AC_P: 353.60203
+  response: 7E80562039304C3
+- expected_values:
+    CX5_AC_P: 377.6783
+  response: '7E8056203930516'
