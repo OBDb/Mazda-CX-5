@@ -4,5 +4,5 @@ test_cases:
     CX5_FLI: 34.5098
   response: 7E80462F42F58
 - expected_values:
-    CX5_FLI: 89.41176
-  response: 7E80462F42FE4
+    CX5_FLI: 94.90196
+  response: 7E80462F42FF2
