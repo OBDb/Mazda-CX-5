@@ -10,11 +10,11 @@ test_cases:
     CX5_ODO: 24872
   response: 7E80662DD01006128
 - expected_values:
-    CX5_ODO: 31926
-  response: 7E80662DD01007CB6
+    CX5_ODO: 31986
+  response: 7E80662DD01007CF2
 - expected_values:
-    CX5_ODO: 31932
-  response: 7E80662DD01007CBC
+    CX5_ODO: 31992
+  response: 7E80662DD01007CF8
 - expected_values:
     CX5_ODO: 31925
   response: |-

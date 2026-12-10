@@ -4,6 +4,9 @@ test_cases:
     CX5_STFT: -14.84375
   response: 7E80462F4066D
 - expected_values:
+    CX5_STFT: -3.90625
+  response: 7E80462F4067B
+- expected_values:
     CX5_STFT: -1.5625
   response: 7E80462F4067E
 - expected_values:

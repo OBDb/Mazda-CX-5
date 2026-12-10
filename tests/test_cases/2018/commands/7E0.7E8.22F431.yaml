@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     CX5_DIST_DTC_CLR: 1145
   response: 7E80562F4310479
+- expected_values:
+    CX5_DIST_DTC_CLR: 5131
+  response: 7E80562F431140B
