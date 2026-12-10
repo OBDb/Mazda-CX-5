@@ -7,8 +7,8 @@ test_cases:
     CX5_12V_V_726: 11.917
   response: 72E0562402A2E8D
 - expected_values:
-    CX5_12V_V_726: 13.611
-  response: 72E0562402A352B
+    CX5_12V_V_726: 12.812
+  response: 72E0562402A320C
 - expected_values:
     CX5_12V_V_726: 14.416
   response: 72E0562402A3850

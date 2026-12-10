@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2203BD
 test_cases:
 - expected_values:
+    CX5_CL_LC: 0.09399
+  response: 7E8056203BD0302
+- expected_values:
     CX5_CL_LC: 0.12012
   response: 7E8056203BD03D8
 - expected_values:
