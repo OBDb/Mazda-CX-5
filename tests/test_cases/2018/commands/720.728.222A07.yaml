@@ -4,8 +4,8 @@ test_cases:
     CX5_TP_RR: null
   response: 72804622A0700
 - expected_values:
-    CX5_TP_RR: 1.86728
-  response: 72804622A0788
+    CX5_TP_RR: 1.85355
+  response: 72804622A0787
 - expected_values:
     CX5_TP_RR: 2.84211
   response: 72804622A07CF
