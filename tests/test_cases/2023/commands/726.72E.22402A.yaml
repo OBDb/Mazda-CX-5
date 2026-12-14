@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     CX5_12V_V_726: null
   response: 72E0562402A0000
+- expected_values:
+    CX5_12V_V_726: 12.798
+  response: 72E0562402A31FE
+- expected_values:
+    CX5_12V_V_726: 14.079
+  response: 72E0562402A36FF
+- expected_values:
+    CX5_12V_V_726: 14.081
+  response: 72E0562402A3701
