@@ -4,23 +4,11 @@ test_cases:
     FRP: 3340
   response: 7E8044123014E
 - expected_values:
-    FRP: 3400
-  response: '7E80441230154'
+    FRP: 12780
+  response: 7E804412304FE
 - expected_values:
-    FRP: 3470
-  response: 7E8044123015B
+    FRP: 15390
+  response: '7E80441230603'
 - expected_values:
-    FRP: 3510
-  response: 7E8044123015F
-- expected_values:
-    FRP: 3680
-  response: '7E80441230170'
-- expected_values:
-    FRP: 4400
-  response: 7E804412301B8
-- expected_values:
-    FRP: 4570
-  response: 7E804412301C9
-- expected_values:
-    FRP: 10000
-  response: 7E804412303E8
+    FRP: 18770
+  response: '7E80441230755'
