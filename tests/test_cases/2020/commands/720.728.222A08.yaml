@@ -1,11 +1,11 @@
 command_id: 720.728.222A08
 test_cases:
 - expected_values:
+    CX5_TP_FR: null
+  response: 72804622A0800
+- expected_values:
     CX5_TP_FR: 1.90847
   response: 72804622A088B
 - expected_values:
     CX5_TP_FR: 2.86957
   response: 72804622A08D1
-- expected_values:
-    CX5_TP_FR: null
-  response: 72804622A08FF
