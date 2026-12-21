@@ -19,5 +19,8 @@ test_cases:
     CX5_OAR: -0.56201
   response: 7E8056203E8DC08
 - expected_values:
+    CX5_OAR: -0.50342
+  response: 7E8056203E8DFC8
+- expected_values:
     CX5_OAR: -0.39459
   response: 7E8056203E8E6BF

@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F404
 test_cases:
 - expected_values:
-    CX5_ENG_LOAD_PCT: 10.19608
-  response: 7E80462F4041A
+    CX5_ENG_LOAD_PCT: 9.41176
+  response: 7E80462F40418
 - expected_values:
-    CX5_ENG_LOAD_PCT: 98.03922
-  response: 7E80462F404FA
+    CX5_ENG_LOAD_PCT: 100
+  response: 7E80462F404FF
