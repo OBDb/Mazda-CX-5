@@ -7,8 +7,8 @@ test_cases:
     CX5_PCM_VEH_ODO: 38220.9
   response: 7E80762F4A60005D501
 - expected_values:
-    CX5_PCM_VEH_ODO: 38246.6
-  response: 7E80762F4A60005D602
+    CX5_PCM_VEH_ODO: 38273.4
+  response: 7E80762F4A60005D70E
 - expected_values:
     CX5_PCM_VEH_ODO: 151733.8
   response: 7E80762F4A60017271A
