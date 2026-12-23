@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F40C
 test_cases:
 - expected_values:
-    CX5_RPM: 546.25
-  response: 7E80562F40C0889
+    CX5_RPM: 541.75
+  response: 7E80562F40C0877
 - expected_values:
     CX5_RPM: 639.75
   response: 7E80562F40C09FF
@@ -10,5 +10,5 @@ test_cases:
     CX5_RPM: 704
   response: 7E80562F40C0B00
 - expected_values:
-    CX5_RPM: 3254.75
-  response: 7E80562F40C32DB
+    CX5_RPM: 3779.25
+  response: 7E80562F40C3B0D
