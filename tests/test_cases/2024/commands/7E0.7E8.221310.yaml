@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221310
 test_cases:
 - expected_values:
-    CX5_EOT: 13.58
-  response: 7E80562131014EE
+    CX5_EOT: 10.46
+  response: 7E80562131013B6
 - expected_values:
     CX5_EOT: 18.88
   response: '7E8056213101700'
