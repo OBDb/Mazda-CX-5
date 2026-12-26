@@ -10,5 +10,5 @@ test_cases:
     FRP: 15390
   response: '7E80441230603'
 - expected_values:
-    FRP: 18120
-  response: '7E80441230714'
+    FRP: 17960
+  response: '7E80441230704'
