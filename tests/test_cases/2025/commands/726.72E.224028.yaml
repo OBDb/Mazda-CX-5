@@ -4,6 +4,12 @@ test_cases:
     CX5_12V_SOC_726: 0
   response: '72E0462402800'
 - expected_values:
+    CX5_12V_SOC_726: 52.94118
+  response: '72E0462402887'
+- expected_values:
+    CX5_12V_SOC_726: 53.33333
+  response: '72E0462402888'
+- expected_values:
     CX5_12V_SOC_726: 54.11765
   response: 72E046240288A
 - expected_values:
