@@ -7,6 +7,9 @@ test_cases:
     CX5_BAROMETRIC_P: 99
   response: 7E80462F43363
 - expected_values:
+    CX5_BAROMETRIC_P: 100
+  response: 7E80462F43364
+- expected_values:
     CX5_BAROMETRIC_P: 102
   response: 7E80462F43366
 - expected_values:
