@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22057D
 test_cases:
 - expected_values:
+    CX5_AAT_ALT: -4
+  response: 7E80462057D48
+- expected_values:
     CX5_AAT_ALT: 21
   response: 7E80462057D7A
 - expected_values:
