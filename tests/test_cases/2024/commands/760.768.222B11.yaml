@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     CX5_LAT_G_760: 13
   response: 76805622B11000D
+- expected_values:
+    CX5_LAT_G_760: -27
+  response: 76805622B11FFE5

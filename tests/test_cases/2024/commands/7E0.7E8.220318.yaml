@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     CX5_VCT_INT_ACT: 25.25
   response: '7E8056203180194'
+- expected_values:
+    CX5_VCT_INT_ACT: 28.6875
+  response: 7E80562031801CB

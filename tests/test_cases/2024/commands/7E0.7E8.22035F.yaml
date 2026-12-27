@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22035F
 test_cases:
 - expected_values:
+    CX5_RO2_V: 0.81445
+  response: 7E80562035F0342
+- expected_values:
     CX5_RO2_V: 1
   response: 7E80562035FF81D
 - expected_values:
