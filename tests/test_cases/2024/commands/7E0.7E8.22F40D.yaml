@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     CX5_VSS: 0
   response: 7E80462F40D00
+- expected_values:
+    CX5_VSS: 20
+  response: 7E80462F40D14
+- expected_values:
+    CX5_VSS: 59
+  response: 7E80462F40D3B

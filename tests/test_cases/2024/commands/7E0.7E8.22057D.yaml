@@ -4,6 +4,9 @@ test_cases:
     CX5_AAT_ALT: -4
   response: 7E80462057D48
 - expected_values:
+    CX5_AAT_ALT: 16
+  response: 7E80462057D70
+- expected_values:
     CX5_AAT_ALT: 21
   response: 7E80462057D7A
 - expected_values:

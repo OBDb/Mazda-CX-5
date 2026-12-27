@@ -5,7 +5,13 @@ test_cases:
   response: 72E0762DA0504000000
 - expected_values:
     CX5_BRAKE_SWITCH: 0
+  response: 72E0762DA0510000000
+- expected_values:
+    CX5_BRAKE_SWITCH: 0
   response: 72E0762DA0564000000
 - expected_values:
     CX5_BRAKE_SWITCH: 1
   response: 72E0762DA0584000000
+- expected_values:
+    CX5_BRAKE_SWITCH: 1
+  response: 72E0762DA0590000000

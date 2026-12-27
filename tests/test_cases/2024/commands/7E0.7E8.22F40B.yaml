@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22F40B
 test_cases:
 - expected_values:
+    CX5_MAP_7E0: 2.75574
+  response: 7E80462F40B13
+- expected_values:
     CX5_MAP_7E0: 3.48093
   response: 7E80462F40B18
 - expected_values:
