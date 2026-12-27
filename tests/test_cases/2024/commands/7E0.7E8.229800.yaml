@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     CX5_AC_P_SENS_V: 0.80371
   response: '7E8056298000337'
+- expected_values:
+    CX5_AC_P_SENS_V: 0.94238
+  response: 7E80562980003C5
