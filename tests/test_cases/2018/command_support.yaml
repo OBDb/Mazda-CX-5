@@ -33,6 +33,7 @@ supported_commands_by_ecu:
   - 7DF.0104
   - 7DF.0105
   - 7DF.0106
+  - 7DF.0110
   - 7DF.0111
   - 7DF.012F
   - 7DF.0131
@@ -256,8 +257,6 @@ unsupported_commands_by_ecu:
   "793":
   - 793.22D901
   - 793.79B.22D901
-  "7DF":
-  - 7DF.0110
   "7E0":
   - 7E0.220380
   - 7E0.22042C

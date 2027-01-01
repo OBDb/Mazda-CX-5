@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220393
 test_cases:
 - expected_values:
-    CX5_AC_P: 194.06051
-  response: 7E805620393029D
+    CX5_AC_P: 190.86968
+  response: '7E8056203930292'
 - expected_values:
     CX5_AC_P: 222.77798
   response: '7E8056203930300'

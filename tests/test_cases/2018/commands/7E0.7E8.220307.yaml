@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.220307
 test_cases:
 - expected_values:
+    CX5_FP_LD: 56.65588
+  response: '7E8056203074885'
+- expected_values:
     CX5_FP_LD: 56.65894
   response: '7E8056203074886'
 - expected_values:
