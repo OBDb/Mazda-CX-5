@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22DD01|fc=1
 test_cases:
 - expected_values:
+    CX5_ODO: 58065
+  response: 7E80662DD0100E2D1
+- expected_values:
     CX5_ODO: 201986
   response: 7E80662DD01031502
 - expected_values:

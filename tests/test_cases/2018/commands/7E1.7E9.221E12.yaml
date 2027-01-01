@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     CX5_GEAR_7E1: REVERSE
   response: 7E904621E123C
+- expected_values:
+    CX5_GEAR_7E1: PARK
+  response: 7E904621E1246

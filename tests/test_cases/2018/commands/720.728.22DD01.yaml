@@ -1,6 +1,9 @@
 command_id: 720.728.22DD01
 test_cases:
 - expected_values:
+    CX5_ODO_720: 58065
+  response: 7280662DD0100E2D1
+- expected_values:
     CX5_ODO_720: 201986
   response: 7280662DD01031502
 - expected_values:
@@ -9,6 +12,3 @@ test_cases:
 - expected_values:
     CX5_ODO_720: 203264
   response: 7280662DD01031A00
-- expected_values:
-    CX5_ODO_720: 208128
-  response: 7280662DD01032D00
